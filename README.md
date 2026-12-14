@@ -8,6 +8,27 @@ Designs a website's service structure, service cards and the multi-step request-
 
 An **Agent Skill**: a `SKILL.md` file with instructions, plus helper files (`references/`, `scripts/`, `assets/`). It follows the open [Agent Skills](https://agentskills.io) format, so it works with any AI agent or LLM, not one vendor. The agent loads it only when your request matches. The skill's instructions are written in Arabic; the agent answers in your language.
 
+## Features
+
+- Designs the information architecture of a service website: services, sub-services and how they connect.
+- Builds a step-by-step request / quote wizard that asks the right questions per service.
+- Researches competitors when useful, then builds the result as working components.
+- Fill in the short project-context block once, and it fits any business.
+
+## Example prompts
+
+Just ask in plain language, in any language. For example:
+
+> Design the service structure for an electrician's website
+
+> Build a quote request wizard for my cleaning company
+
+> Turn my long contact form into a step-by-step flow
+
+## What you get
+
+A site structure, the wizard flow with its questions, and ready-to-use components.
+
 ## Install
 
 **Any coding agent** (Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf and more), one command:
@@ -39,6 +60,8 @@ MIT.
 <div dir="rtl">
 
 ## بالعربي
+
+بتبني هيكلة الخدمات بموقعك ونموذج طلب عرض سعر خطوة بخطوة، جاهز للاستعمال.
 
 هاي سكل (Agent Skill) بتشتغل مع أي وكيل ذكاء اصطناعي أو أي LLM، مو بس Claude. ركّبها بأمر واحد: `npx skills add ahmadabushaar/service-website-quote-wizard-architect-Skill`، أو انسخ محتوى `SKILL.md` كتعليمات للموديل اللي بتستعملو.
 
